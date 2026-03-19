@@ -5,14 +5,14 @@
 
 /* ─── Design Tokens (Tailwind v4) ─── */
 @theme {
-  --color-bg-primary: #0a0a0a;
-  --color-bg-secondary: #111111;
-  --color-bg-tertiary: #1a1a1a;
-  --color-gold: #c9a84c;
-  --color-gold-hover: #e8c56a;
-  --color-text-primary: #f5f0e8;
-  --color-text-secondary: #9a9a8a;
-  --color-border-subtle: #2a2a2a;
+  --color-bg-primary: #476648;
+  --color-bg-secondary: #3B563C;
+  --color-bg-tertiary: #3F5D40;
+  --color-gold: #F7F5F2;
+  --color-gold-hover: #FFFFFF;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #D5DCD2;
+  --color-border-subtle: #5A7A5B;
 
   --font-heading: "Playfair Display", serif;
   --font-body: "Inter Variable", sans-serif;
