@@ -79,10 +79,10 @@ export default function Navbar() {
             }}
             className="text-center"
           >
-            <span className="font-heading text-3xl md:text-4xl text-text-primary tracking-[0.15em] uppercase">
+            <span className={`font-heading text-3xl md:text-4xl tracking-[0.15em] uppercase transition-colors duration-500 ${scrolled ? "text-text-primary" : "text-white"}`}>
               Toledo
             </span>
-            <span className="block text-[10px] md:text-xs text-text-secondary tracking-[0.35em] uppercase mt-0.5">
+            <span className={`block text-[10px] md:text-xs tracking-[0.35em] uppercase mt-0.5 transition-colors duration-500 ${scrolled ? "text-text-secondary" : "text-white/60"}`}>
               Bar de Tapas
             </span>
           </a>
@@ -90,7 +90,7 @@ export default function Navbar() {
           {/* Language switcher — top right */}
           <button
             onClick={toggleLang}
-            className="absolute right-0 top-1/2 -translate-y-1/2 flex items-center gap-1.5 text-text-secondary hover:text-text-primary transition-colors duration-300"
+            className={`absolute right-0 top-1/2 -translate-y-1/2 flex items-center gap-1.5 transition-colors duration-300 ${scrolled ? "text-text-secondary hover:text-text-primary" : "text-white/60 hover:text-white"}`}
             aria-label="Toggle language"
           >
             {lang === "es" ? <FlagUY size={22} /> : <FlagUS size={22} />}
@@ -102,7 +102,7 @@ export default function Navbar() {
           {/* Mobile Toggle — top left */}
           <button
             onClick={() => setOpen(!open)}
-            className="absolute left-0 top-1/2 -translate-y-1/2 md:hidden text-text-primary hover:text-gold transition-colors"
+            className={`absolute left-0 top-1/2 -translate-y-1/2 md:hidden transition-colors ${scrolled ? "text-text-primary hover:text-gold" : "text-white hover:text-white/80"}`}
             aria-label={open ? "Close menu" : "Open menu"}
           >
             {open ? <X size={22} /> : <Menu size={22} />}
@@ -118,8 +118,8 @@ export default function Navbar() {
                 onClick={(e) => scrollTo(e, link.href, link.key)}
                 className={`text-sm tracking-wide transition-all duration-300 ${
                   active === link.key
-                    ? "text-text-primary border-b border-text-primary pb-0.5"
-                    : "text-text-secondary hover:text-text-primary"
+                    ? `pb-0.5 border-b ${scrolled ? "text-text-primary border-text-primary" : "text-white border-white"}`
+                    : scrolled ? "text-text-secondary hover:text-text-primary" : "text-white/60 hover:text-white"
                 }`}
               >
                 {t(`nav.${link.key}`)}

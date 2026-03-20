@@ -40,6 +40,11 @@ export default function Contact() {
   return (
     <section id="contacto" className="py-24 px-6 bg-bg-secondary">
       <div className="mx-auto max-w-4xl">
+        {/* Ambient image */}
+        <div className="mb-14 aspect-[21/9] rounded-sm overflow-hidden max-w-3xl mx-auto">
+          <img src="/ambiente-2.webp" alt="Toledo ambiente" className="w-full h-full object-cover" loading="lazy" />
+        </div>
+
         <p className="text-gold text-xs uppercase tracking-widest text-center">
           {t("contact.eyebrow")}
         </p>

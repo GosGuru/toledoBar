@@ -6,11 +6,14 @@ export default function About() {
   return (
     <section id="nosotros" className="py-24 px-6 bg-bg-secondary">
       <div className="mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
-        {/* Image placeholder */}
-        <div className="relative aspect-[4/5] bg-bg-tertiary rounded-sm overflow-hidden border border-border-subtle flex items-center justify-center order-2 md:order-2">
-          <span className="text-text-secondary/40 text-sm tracking-widest uppercase">
-            {t("about.photoAlt")}
-          </span>
+        {/* Image */}
+        <div className="relative aspect-[4/5] rounded-sm overflow-hidden order-2 md:order-2">
+          <img
+            src="/ambiente-1.webp"
+            alt={t("about.photoAlt")}
+            className="w-full h-full object-cover"
+            loading="lazy"
+          />
         </div>
 
         {/* Text */}

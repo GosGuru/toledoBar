@@ -15,6 +15,16 @@ export default function Menu() {
   return (
     <section id="menu" className="py-24 px-6">
       <div className="mx-auto max-w-5xl">
+        {/* Decorative images */}
+        <div className="mb-12 grid grid-cols-2 gap-4 max-w-2xl mx-auto">
+          <div className="aspect-[4/3] rounded-sm overflow-hidden">
+            <img src="/tapas-1.jpg" alt="Tapas Toledo" className="w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div className="aspect-[4/3] rounded-sm overflow-hidden">
+            <img src="/tapas-2.jpg" alt="Tapas Toledo" className="w-full h-full object-cover" loading="lazy" />
+          </div>
+        </div>
+
         {/* Header */}
         <p className="text-gold text-xs uppercase tracking-widest text-center">
           {t("menu.eyebrow")}

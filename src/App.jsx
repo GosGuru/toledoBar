@@ -7,7 +7,6 @@ import WineBar from "./components/WineBar";
 import About from "./components/About";
 import Details from "./components/Details";
 import Events from "./components/Events";
-import GiftCard from "./components/GiftCard";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -55,9 +54,6 @@ export default function App() {
         </div>
         <div className="fade-in">
           <Events />
-        </div>
-        <div className="fade-in">
-          <GiftCard />
         </div>
         <div className="fade-in">
           <Contact />
